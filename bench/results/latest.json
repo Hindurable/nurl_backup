@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generated_utc": "2027-01-01T09:55:29Z",
+  "generated_utc": "2027-01-02T09:18:18Z",
   "commit": "4552f6ad982e31f9db33123a99195aabb27dff14",
-  "run_url": "https://github.com/Hindurable/nurl_backup/actions/runs/53121291827",
+  "run_url": "https://github.com/Hindurable/nurl_backup/actions/runs/53276454962",
   "host": {
     "label": "GitHub Actions ubuntu-latest runner",
     "kernel": "Linux 7.0.0-1024-azure x86_64",
-    "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
     "cores": 4,
-    "mem_kb": 16365584
+    "mem_kb": 16366600
   },
   "toolchains": {
     "nurl": "v0.105.0",
@@ -25,8 +25,8 @@
     "compile_reps": 3,
     "workload_scale": 1
   },
-  "floor_ms": { "nurl": 3.121, "c": 3.138, "rust": 3.254, "node": 29.988, "python": 15.088 },
-  "floor_compile_ms": { "nurl_frontend": 4.955, "nurl": 88.861, "nurl_warm": 26.946, "c": 36.342, "rust": 54.936 },
+  "floor_ms": { "nurl": 3.398, "c": 3.395, "rust": 3.609, "node": 28.747, "python": 15.345 },
+  "floor_compile_ms": { "nurl_frontend": 5.761, "nurl": 95.836, "nurl_warm": 32.420, "c": 41.413, "rust": 56.283 },
   "benchmarks": [
     {
       "name": "lcg",
@@ -35,9 +35,9 @@
       "languages": ["nurl", "c", "rust", "node", "python"],
       "checksum": "-7585129161289236796",
       "verified": true,
-      "run_ms": { "nurl": 39.579, "c": 39.424, "rust": 39.614, "node": 1811.361, "python": 5019.364 },
+      "run_ms": { "nurl": 41.408, "c": 41.322, "rust": 41.454, "node": 1803.731, "python": 4798.765 },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 4, "python": 1 },
-      "compile_ms": { "nurl_frontend": 5.323, "nurl": 96.008, "nurl_warm": 27.757, "c": 43.199, "rust": 59.943 }
+      "compile_ms": { "nurl_frontend": 5.759, "nurl": 99.717, "nurl_warm": 30.470, "c": 47.469, "rust": 61.414 }
     },
     {
       "name": "packet_classifier",
@@ -46,9 +46,9 @@
       "languages": ["nurl", "c", "rust", "node", "python"],
       "checksum": "4205972061",
       "verified": true,
-      "run_ms": { "nurl": 55.315, "c": 55.223, "rust": 55.359, "node": 163.262, "python": 4301.768 },
+      "run_ms": { "nurl": 58.648, "c": 58.461, "rust": 58.720, "node": 168.489, "python": 4029.544 },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 5, "python": 1 },
-      "compile_ms": { "nurl_frontend": 5.235, "nurl": 94.304, "nurl_warm": 27.530, "c": 43.482, "rust": 58.508 }
+      "compile_ms": { "nurl_frontend": 5.807, "nurl": 99.756, "nurl_warm": 30.630, "c": 48.994, "rust": 62.118 }
     },
     {
       "name": "ring_write",
@@ -57,9 +57,9 @@
       "languages": ["nurl", "c", "rust", "node", "python"],
       "checksum": "8299504528805184357",
       "verified": true,
-      "run_ms": { "nurl": 42.656, "c": 42.759, "rust": 43.231, "node": 76.713, "python": 6472.426 },
+      "run_ms": { "nurl": 44.569, "c": 44.492, "rust": 44.742, "node": 70.437, "python": 6082.532 },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 5, "python": 1 },
-      "compile_ms": { "nurl_frontend": 8.643, "nurl": 114.121, "nurl_warm": 30.944, "c": 43.886, "rust": 59.572 }
+      "compile_ms": { "nurl_frontend": 9.458, "nurl": 116.143, "nurl_warm": 34.490, "c": 49.790, "rust": 63.198 }
     },
     {
       "name": "histogram_bins",
@@ -68,9 +68,9 @@
       "languages": ["nurl", "c", "rust", "node", "python"],
       "checksum": "1215643728",
       "verified": true,
-      "run_ms": { "nurl": 42.894, "c": 43.363, "rust": 43.276, "node": 74.508, "python": 5904.817 },
+      "run_ms": { "nurl": 41.973, "c": 43.025, "rust": 43.141, "node": 70.815, "python": 5644.427 },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 5, "python": 1 },
-      "compile_ms": { "nurl_frontend": 8.692, "nurl": 110.863, "nurl_warm": 30.759, "c": 66.160, "rust": 66.540 }
+      "compile_ms": { "nurl_frontend": 9.448, "nurl": 116.032, "nurl_warm": 34.522, "c": 71.962, "rust": 70.751 }
     },
     {
       "name": "prefix_scan",
@@ -79,9 +79,9 @@
       "languages": ["nurl", "c", "rust", "node", "python"],
       "checksum": "492982549",
       "verified": true,
-      "run_ms": { "nurl": 22.744, "c": 22.592, "rust": 22.868, "node": 70.611, "python": 4078.838 },
+      "run_ms": { "nurl": 23.983, "c": 23.696, "rust": 24.146, "node": 73.651, "python": 4151.849 },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 5, "python": 1 },
-      "compile_ms": { "nurl_frontend": 8.591, "nurl": 101.460, "nurl_warm": 30.943, "c": 47.023, "rust": 63.135 }
+      "compile_ms": { "nurl_frontend": 9.930, "nurl": 107.373, "nurl_warm": 35.135, "c": 52.807, "rust": 67.120 }
     },
     {
       "name": "binary_search",
@@ -90,9 +90,9 @@
       "languages": ["nurl", "c", "rust", "node", "python"],
       "checksum": "805907445",
       "verified": true,
-      "run_ms": { "nurl": 30.030, "c": 37.222, "rust": 37.762, "node": 112.682, "python": 6358.535 },
+      "run_ms": { "nurl": 38.193, "c": 41.812, "rust": 41.825, "node": 110.732, "python": 5981.714 },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 5, "python": 1 },
-      "compile_ms": { "nurl_frontend": 9.091, "nurl": 117.974, "nurl_warm": 31.701, "c": 45.663, "rust": 65.644 }
+      "compile_ms": { "nurl_frontend": 9.676, "nurl": 121.656, "nurl_warm": 35.331, "c": 50.146, "rust": 67.907 }
     },
     {
       "name": "sort_window",
@@ -101,9 +101,9 @@
       "languages": ["nurl", "c", "rust", "node", "python"],
       "checksum": "2815490238",
       "verified": true,
-      "run_ms": { "nurl": 37.924, "c": 37.238, "rust": 37.860, "node": 191.183, "python": 10844.127 },
+      "run_ms": { "nurl": 28.766, "c": 28.696, "rust": 28.941, "node": 197.233, "python": 11963.034 },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 5, "python": 1 },
-      "compile_ms": { "nurl_frontend": 9.009, "nurl": 116.017, "nurl_warm": 30.788, "c": 50.954, "rust": 69.596 }
+      "compile_ms": { "nurl_frontend": 9.815, "nurl": 121.854, "nurl_warm": 35.143, "c": 56.583, "rust": 73.304 }
     },
     {
       "name": "bloom_filter",
@@ -112,9 +112,9 @@
       "languages": ["nurl", "c", "rust", "node", "python"],
       "checksum": "2351703",
       "verified": true,
-      "run_ms": { "nurl": 16.018, "c": 15.898, "rust": 16.209, "node": 2824.840, "python": 7200.013 },
+      "run_ms": { "nurl": 18.792, "c": 19.540, "rust": 20.534, "node": 2820.410, "python": 7211.508 },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 2, "python": 1 },
-      "compile_ms": { "nurl_frontend": 9.544, "nurl": 115.183, "nurl_warm": 31.725, "c": 49.523, "rust": 67.337 }
+      "compile_ms": { "nurl_frontend": 10.709, "nurl": 120.230, "nurl_warm": 36.026, "c": 54.641, "rust": 69.568 }
     },
     {
       "name": "hash_join",
@@ -123,9 +123,9 @@
       "languages": ["nurl", "c", "rust", "node", "python"],
       "checksum": "6152419568754618368",
       "verified": true,
-      "run_ms": { "nurl": 26.081, "c": 25.920, "rust": 29.141, "node": 3506.239, "python": 7261.987 },
+      "run_ms": { "nurl": 28.073, "c": 28.683, "rust": 31.691, "node": 3476.688, "python": 7758.772 },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 2, "python": 1 },
-      "compile_ms": { "nurl_frontend": 12.476, "nurl": 152.801, "nurl_warm": 34.458, "c": 109.838, "rust": 112.874 }
+      "compile_ms": { "nurl_frontend": 13.508, "nurl": 160.309, "nurl_warm": 38.956, "c": 117.195, "rust": 114.501 }
     },
     {
       "name": "sieve",
@@ -134,9 +134,9 @@
       "languages": ["nurl", "c", "rust", "node", "python"],
       "checksum": "664579",
       "verified": true,
-      "run_ms": { "nurl": 42.612, "c": 44.037, "rust": 38.255, "node": 93.597, "python": 3383.707 },
+      "run_ms": { "nurl": 24.701, "c": 28.266, "rust": 24.356, "node": 75.662, "python": 3229.403 },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 5, "python": 2 },
-      "compile_ms": { "nurl_frontend": 9.050, "nurl": 118.129, "nurl_warm": 31.135, "c": 51.334, "rust": 69.853 }
+      "compile_ms": { "nurl_frontend": 9.650, "nurl": 121.292, "nurl_warm": 35.261, "c": 57.615, "rust": 74.814 }
     },
     {
       "name": "fib",
@@ -145,9 +145,9 @@
       "languages": ["nurl", "c", "rust", "node", "python"],
       "checksum": "9227465",
       "verified": true,
-      "run_ms": { "nurl": 27.579, "c": 28.805, "rust": 28.552, "node": 128.511, "python": 961.433 },
+      "run_ms": { "nurl": 30.420, "c": 32.066, "rust": 32.246, "node": 136.150, "python": 1120.711 },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 5, "python": 5 },
-      "compile_ms": { "nurl_frontend": 5.262, "nurl": 95.232, "nurl_warm": 27.066, "c": 42.548, "rust": 59.028 }
+      "compile_ms": { "nurl_frontend": 6.001, "nurl": 100.435, "nurl_warm": 31.093, "c": 47.826, "rust": 62.453 }
     },
     {
       "name": "collatz",
@@ -156,9 +156,9 @@
       "languages": ["nurl", "c", "rust", "node", "python"],
       "checksum": "350",
       "verified": true,
-      "run_ms": { "nurl": 15.199, "c": 14.814, "rust": 15.186, "node": 64.117, "python": 637.329 },
+      "run_ms": { "nurl": 14.417, "c": 14.309, "rust": 14.512, "node": 54.721, "python": 692.628 },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 5, "python": 5 },
-      "compile_ms": { "nurl_frontend": 5.549, "nurl": 98.675, "nurl_warm": 28.200, "c": 43.897, "rust": 59.802 }
+      "compile_ms": { "nurl_frontend": 6.066, "nurl": 101.455, "nurl_warm": 31.063, "c": 48.995, "rust": 63.112 }
     },
     {
       "name": "matmul",
@@ -167,9 +167,9 @@
       "languages": ["nurl", "c", "rust", "node", "python"],
       "checksum": "393199",
       "verified": true,
-      "run_ms": { "nurl": 19.306, "c": 19.317, "rust": 19.447, "node": 75.413, "python": 2767.418 },
+      "run_ms": { "nurl": 35.939, "c": 35.592, "rust": 35.834, "node": 74.030, "python": 2950.899 },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 5, "python": 2 },
-      "compile_ms": { "nurl_frontend": 9.443, "nurl": 117.686, "nurl_warm": 31.930, "c": 54.686, "rust": 78.791 }
+      "compile_ms": { "nurl_frontend": 9.888, "nurl": 122.705, "nurl_warm": 35.062, "c": 59.611, "rust": 83.713 }
     },
     {
       "name": "json_parse",
@@ -178,9 +178,9 @@
       "languages": ["nurl", "c", "rust", "node", "python"],
       "checksum": "20",
       "verified": true,
-      "run_ms": { "nurl": 7.439, "c": 11.328, "rust": 15.309, "node": 40.074, "python": 35.205 },
+      "run_ms": { "nurl": 8.030, "c": 13.355, "rust": 18.545, "node": 39.255, "python": 36.421 },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 5, "python": 5 },
-      "compile_ms": { "nurl_frontend": 52.157, "nurl": 393.045, "nurl_warm": 75.594, "c": 86.665, "rust": 164.344 }
+      "compile_ms": { "nurl_frontend": 55.956, "nurl": 385.394, "nurl_warm": 82.186, "c": 90.869, "rust": 162.754 }
     },
     {
       "name": "nbody",
@@ -189,9 +189,9 @@
       "languages": ["nurl", "c", "rust", "node", "python"],
       "checksum": "4595260366167553674",
       "verified": true,
-      "run_ms": { "nurl": 23.836, "c": 38.262, "rust": 23.871, "node": 94.380, "python": 2459.857 },
-      "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 5, "python": 3 },
-      "compile_ms": { "nurl_frontend": 10.356, "nurl": 119.067, "nurl_warm": 32.449, "c": 66.474, "rust": 94.883 }
+      "run_ms": { "nurl": 26.418, "c": 49.110, "rust": 27.573, "node": 103.852, "python": 3044.088 },
+      "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 5, "python": 2 },
+      "compile_ms": { "nurl_frontend": 11.241, "nurl": 124.587, "nurl_warm": 36.248, "c": 72.994, "rust": 98.400 }
     },
     {
       "name": "safe_record_array",
@@ -200,9 +200,9 @@
       "languages": ["nurl", "c", "rust"],
       "checksum": "7272179836431339923",
       "verified": true,
-      "run_ms": { "nurl": 62.922, "c": 57.752, "rust": 61.923, "node": null, "python": null },
+      "run_ms": { "nurl": 59.074, "c": 57.417, "rust": 66.007, "node": null, "python": null },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 0, "python": 0 },
-      "compile_ms": { "nurl_frontend": 14.567, "nurl": 248.937, "nurl_warm": 37.268, "c": 53.072, "rust": 84.770 }
+      "compile_ms": { "nurl_frontend": 15.518, "nurl": 242.339, "nurl_warm": 41.437, "c": 59.583, "rust": 87.197 }
     },
     {
       "name": "payload_state_machine",
@@ -211,9 +211,9 @@
       "languages": ["nurl", "c", "rust"],
       "checksum": "7410019181044824385",
       "verified": true,
-      "run_ms": { "nurl": 80.512, "c": 78.922, "rust": 80.158, "node": null, "python": null },
+      "run_ms": { "nurl": 76.588, "c": 73.177, "rust": 76.123, "node": null, "python": null },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 0, "python": 0 },
-      "compile_ms": { "nurl_frontend": 19.890, "nurl": 220.662, "nurl_warm": 43.410, "c": 57.440, "rust": 88.933 }
+      "compile_ms": { "nurl_frontend": 21.354, "nurl": 219.884, "nurl_warm": 47.134, "c": 62.963, "rust": 91.157 }
     },
     {
       "name": "captured_closure_queue",
@@ -222,9 +222,9 @@
       "languages": ["nurl", "c", "rust"],
       "checksum": "1139091110298229923",
       "verified": true,
-      "run_ms": { "nurl": 90.636, "c": 82.808, "rust": 100.209, "node": null, "python": null },
+      "run_ms": { "nurl": 90.720, "c": 87.436, "rust": 97.689, "node": null, "python": null },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 0, "python": 0 },
-      "compile_ms": { "nurl_frontend": 18.413, "nurl": 271.759, "nurl_warm": 41.227, "c": 65.437, "rust": 115.609 }
+      "compile_ms": { "nurl_frontend": 19.663, "nurl": 267.098, "nurl_warm": 44.744, "c": 70.636, "rust": 117.211 }
     },
     {
       "name": "dynamic_method_mix",
@@ -233,9 +233,9 @@
       "languages": ["nurl", "c", "rust"],
       "checksum": "1376727108579200197",
       "verified": true,
-      "run_ms": { "nurl": 113.895, "c": 108.041, "rust": 109.275, "node": null, "python": null },
+      "run_ms": { "nurl": 120.697, "c": 119.425, "rust": 116.596, "node": null, "python": null },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 0, "python": 0 },
-      "compile_ms": { "nurl_frontend": 16.693, "nurl": 265.864, "nurl_warm": 39.318, "c": 61.197, "rust": 105.681 }
+      "compile_ms": { "nurl_frontend": 18.154, "nurl": 260.429, "nurl_warm": 44.404, "c": 68.152, "rust": 108.656 }
     },
     {
       "name": "csv_table_pipeline",
@@ -244,9 +244,9 @@
       "languages": ["nurl", "c", "rust"],
       "checksum": "4173891341820504351",
       "verified": true,
-      "run_ms": { "nurl": 83.803, "c": 98.133, "rust": 90.515, "node": null, "python": null },
+      "run_ms": { "nurl": 83.327, "c": 96.251, "rust": 85.253, "node": null, "python": null },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 0, "python": 0 },
-      "compile_ms": { "nurl_frontend": 61.994, "nurl": 571.368, "nurl_warm": 84.992, "c": 178.367, "rust": 261.007 }
+      "compile_ms": { "nurl_frontend": 67.615, "nurl": 562.148, "nurl_warm": 94.051, "c": 183.515, "rust": 257.981 }
     },
     {
       "name": "chacha20",
@@ -255,9 +255,9 @@
       "languages": ["nurl", "c", "rust"],
       "checksum": "3720502699256473595",
       "verified": true,
-      "run_ms": { "nurl": 6.395, "c": 36.021, "rust": 35.453, "node": null, "python": null },
+      "run_ms": { "nurl": 9.686, "c": 41.306, "rust": 33.810, "node": null, "python": null },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 0, "python": 0 },
-      "compile_ms": { "nurl_frontend": 58.628, "nurl": 490.863, "nurl_warm": 81.213, "c": 74.342, "rust": 107.426 }
+      "compile_ms": { "nurl_frontend": 65.546, "nurl": 493.011, "nurl_warm": 91.612, "c": 80.478, "rust": 110.382 }
     },
     {
       "name": "poly1305",
@@ -266,9 +266,9 @@
       "languages": ["nurl", "c", "rust"],
       "checksum": "2498856793803813402",
       "verified": true,
-      "run_ms": { "nurl": 11.892, "c": 27.400, "rust": 27.641, "node": null, "python": null },
+      "run_ms": { "nurl": 13.632, "c": 23.094, "rust": 23.312, "node": null, "python": null },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 0, "python": 0 },
-      "compile_ms": { "nurl_frontend": 48.574, "nurl": 312.215, "nurl_warm": 71.187, "c": 79.614, "rust": 122.192 }
+      "compile_ms": { "nurl_frontend": 54.190, "nurl": 313.931, "nurl_warm": 79.426, "c": 84.754, "rust": 124.710 }
     },
     {
       "name": "blake2b",
@@ -277,9 +277,9 @@
       "languages": ["nurl", "c", "rust"],
       "checksum": "8590291023788228918",
       "verified": true,
-      "run_ms": { "nurl": 45.821, "c": 57.089, "rust": 68.219, "node": null, "python": null },
+      "run_ms": { "nurl": 44.288, "c": 66.896, "rust": 71.264, "node": null, "python": null },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 0, "python": 0 },
-      "compile_ms": { "nurl_frontend": 26.049, "nurl": 280.344, "nurl_warm": 48.184, "c": 75.196, "rust": 116.525 }
+      "compile_ms": { "nurl_frontend": 29.006, "nurl": 279.947, "nurl_warm": 54.915, "c": 80.699, "rust": 120.326 }
     },
     {
       "name": "sha512",
@@ -288,9 +288,9 @@
       "languages": ["nurl", "c", "rust"],
       "checksum": "7091519178481951668",
       "verified": true,
-      "run_ms": { "nurl": 49.470, "c": 46.597, "rust": 51.042, "node": null, "python": null },
+      "run_ms": { "nurl": 48.578, "c": 49.158, "rust": 51.715, "node": null, "python": null },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 0, "python": 0 },
-      "compile_ms": { "nurl_frontend": 25.815, "nurl": 312.636, "nurl_warm": 47.862, "c": 74.589, "rust": 103.689 }
+      "compile_ms": { "nurl_frontend": 28.321, "nurl": 320.212, "nurl_warm": 54.543, "c": 80.182, "rust": 106.371 }
     },
     {
       "name": "x25519",
@@ -299,9 +299,9 @@
       "languages": ["nurl", "c", "rust"],
       "checksum": "6127485567278337128",
       "verified": true,
-      "run_ms": { "nurl": 32.232, "c": 52.322, "rust": 51.052, "node": null, "python": null },
+      "run_ms": { "nurl": 34.041, "c": 51.081, "rust": 51.608, "node": null, "python": null },
       "reps": { "nurl": 5, "c": 5, "rust": 5, "node": 0, "python": 0 },
-      "compile_ms": { "nurl_frontend": 42.332, "nurl": 1210.321, "nurl_warm": 65.403, "c": 930.894, "rust": 497.844 }
+      "compile_ms": { "nurl_frontend": 45.629, "nurl": 1215.996, "nurl_warm": 71.079, "c": 951.950, "rust": 497.724 }
     }
   ]
 }
